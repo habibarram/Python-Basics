@@ -206,3 +206,8 @@ Title: Inception
 ---
 
 ⭐ = Stronger projects
+## 🎓 Certifications
+
+[![IBM SkillsBuild](https://images.credly.com/size/220x220/images/ai-fundamentals-foundations-for-understanding-ai.png)](https://www.credly.com/earner/earned/badge/b4ece3c3-eb7f-4fe3-a461-e52d974e43ac)
+
+**AI Fundamentals: Foundations for Understanding AI** — IBM SkillsBuild
